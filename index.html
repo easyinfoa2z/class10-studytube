@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 10 StudyTube</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📚 Class 10 StudyTube</h1>
+
+<p>Learn Every Chapter with YouTube Videos</p>
+
+</header>
+
+<div class="container">
+
+<div class="top">
+
+<input
+type="text"
+id="search"
+placeholder="Search Subject, Lesson..."
+>
+
+<button onclick="searchVideos()">
+Search
+</button>
+
+</div>
+
+<div class="form">
+
+<h2>Add New Video</h2>
+
+<input
+id="subject"
+placeholder="Subject (Maths, Science...)"
+>
+
+<input
+id="chapter"
+placeholder="Chapter"
+>
+
+<input
+id="lesson"
+placeholder="Lesson Name"
+>
+
+<input
+id="link"
+placeholder="YouTube Link"
+>
+
+<button onclick="addVideo()">
+
+Add Video
+
+</button>
+
+</div>
+
+<div id="videos">
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
